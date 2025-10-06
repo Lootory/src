@@ -1,0 +1,99 @@
+{
+  "name": "lootory-platform",
+  "version": "1.0.0",
+  "description": "Revolutionary P2P Trading Platform for Gaming Assets",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "lint:fix": "eslint . --ext ts,tsx --fix",
+    "type-check": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "lucide-react": "^0.263.1",
+    "sonner": "^2.0.3",
+    "motion": "^11.0.0",
+    "recharts": "^2.8.0",
+    "react-hook-form": "^7.55.0",
+    "react-slick": "^0.29.0",
+    "react-responsive-masonry": "^2.1.7",
+    "react-dnd": "^16.0.1",
+    "react-dnd-html5-backend": "^16.0.1",
+    "re-resizable": "^6.9.9",
+    "@hookform/resolvers": "^3.3.0",
+    "zod": "^3.22.0",
+    "date-fns": "^2.30.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0",
+    "class-variance-authority": "^0.7.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@types/react-slick": "^0.23.10",
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.5",
+    "typescript": "^5.0.2",
+    "tailwindcss": "^4.0.0-alpha.1",
+    "postcss": "^8.4.27",
+    "autoprefixer": "^10.4.14",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.3",
+    "prettier": "^3.0.0",
+    "vitest": "^0.34.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/user-event": "^14.4.3"
+  },
+  "keywords": [
+    "gaming",
+    "trading",
+    "p2p",
+    "web3",
+    "nft",
+    "blockchain",
+    "react",
+    "typescript",
+    "tailwind",
+    "supabase",
+    "github-integration"
+  ],
+  "author": "LOOTORY Team <dev@lootory.gg>",
+  "license": "MIT",
+  "homepage": "https://lootory.gg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lootory/lootory-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lootory/lootory-platform/issues",
+    "email": "dev@lootory.gg"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
